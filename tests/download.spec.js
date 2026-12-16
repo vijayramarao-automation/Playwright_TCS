@@ -102,9 +102,9 @@ test("prompt dialog", async({page})=>{
             expect(dialog.message()).toContain("Enter name:")
             console.log(await dialog.type());
             console.log(await dialog.message());
-            await dialog.accept("Playwright")
+            await dialog.accept("Playwright");
         }else{
-            await dialog.accept()
+            await dialog.accept();
         }
     })
     await page.getByRole("button",{name:"Prompt"}).click();
