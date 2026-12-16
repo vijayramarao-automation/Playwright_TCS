@@ -6,7 +6,7 @@ test.describe('describe check the tests', () => {
         await page.goto('https://parabank.parasoft.com/parabank/index.htm');
     })
 
-    test('title_bankCheck', async({ page }) => {
+    test('title_ParaBankingCheck', async({ page }) => {
         expect(await page.title()).toBe('ParaBank | Welcome | Online Banking');
         expect(await page.title()).toMatch(/ParaBank/);
     });
