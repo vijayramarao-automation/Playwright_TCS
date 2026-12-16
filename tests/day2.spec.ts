@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test'
 
-test.describe('describe check', () => {
+test.describe('describe check the tests', () => {
 
     test.beforeEach( async({ page }) => {
         await page.goto('https://parabank.parasoft.com/parabank/index.htm');
