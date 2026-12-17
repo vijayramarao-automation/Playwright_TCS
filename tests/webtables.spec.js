@@ -29,7 +29,7 @@ test('webtable handling', async ({ page }) => {
     await page.waitForTimeout(2000);
 })
 
-test.only('page navigation with web table', async ({ page }) => {
+test('page navigation with web table', async ({ page }) => {
     await page.goto("https://testautomationpractice.blogspot.com/");
 
     const cols = page.locator('#productTable tr th')
